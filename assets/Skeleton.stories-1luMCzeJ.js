@@ -1,0 +1,10 @@
+import{i as e}from"./preload-helper-xPQekRTU.js";import{It as t,Lt as n,ft as r,nn as i,s as a,t as o,tn as s,un as c,ut as l,yn as u,zt as d}from"./iframe-C4FndJ61.js";import{a as f,i as p,n as m,r as h,t as g}from"./create-runtime-stories-IljpA6sF.js";import{n as _,t as v}from"./figmaDesign-BuxWJBGH.js";import{n as y,t as b}from"./Skeleton-BqMqfOka.js";function x(e,r){i(r,!1),a();var o=T(),u=n(o);C(u,{name:`Playground`,args:{width:`200px`,height:`20px`},parameters:{docs:{description:{story:`Playground: every prop wired to live controls.`}},__svelteCsf:{rawCode:`<Skeleton {...args} />`}}}),C(d(u,2),{name:`Overview`,asChild:!0,parameters:{layout:`padded`,controls:{disable:!0},docs:{description:{story:`Overview: all common variants composed in a single story.`}},__svelteCsf:{rawCode:`<div class="flex flex-col gap-6">
+  <div class="flex flex-wrap items-center gap-3">
+    <Skeleton />
+    <Skeleton width="400px" />
+  </div>
+  <div class="flex flex-wrap items-center gap-3">
+    <Skeleton width="120px" height="120px" />
+    <Skeleton width="80px" height="80px" class="rounded-lg" />
+  </div>
+</div>`}},children:(e,n)=>{var r=w(),i=t(r),a=t(i);b(a,{}),b(d(a,2),{width:`400px`}),c(i);var o=d(i,2),s=t(o);b(s,{width:`120px`,height:`120px`}),b(d(s,2),{width:`80px`,height:`80px`,class:`rounded-lg`}),c(o),c(r),l(e,r)},$$slots:{default:!0}}),l(e,o),s()}var S,C,w,T,E,D,O,k;e((()=>{u(),f(),p(),_(),y(),o(),m(),S={title:`lib/components/Skeleton`,component:b,parameters:{layout:`centered`,design:v(`https://www.figma.com/design/T6TXRdKEdKc1oKiIs0zZiD/Kiosk-Design-System?node-id=8-721`)}},{Story:C}=h(S),w=r(`<div class="flex flex-col gap-6"><div class="flex flex-wrap items-center gap-3"><!> <!></div> <div class="flex flex-wrap items-center gap-3"><!> <!></div></div>`),T=r(`<!> <!>`,1),x.__docgen={data:[],name:`Skeleton.stories.svelte`},E=g(x,S),D=[`Playground`,`Overview`],O={...E.Playground,tags:[`svelte-csf-v5`]},k={...E.Overview,tags:[`svelte-csf-v5`]}}))();export{k as Overview,O as Playground,D as __namedExportsOrder,S as default};
